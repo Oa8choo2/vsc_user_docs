@@ -27,7 +27,7 @@ To get help:
     ```
 2.  use Google
 
-3. contact [{{hpcinfo}}](mailto:{{hpcinfo}}) in case
+3. contact [{{ hpcinfo }}](mailto:{{ hpcinfo }}) in case
 of problems or questions (even for basic things!)
 
 ### Errors
@@ -37,7 +37,7 @@ will be error output or a message explaining you this. Read this
 carefully and try to act on it. Try googling the error first to find any
 possible solution, but if you can't come up with something in 15
 minutes, don't hesitate to mail 
-[{{hpcinfo}}](mailto:{{hpcinfo}})
+[{{ hpcinfo }}](mailto:{{ hpcinfo }})
 
 ## Basic terminal usage
 
@@ -210,17 +210,17 @@ in a variety of ways.
 We limit ourselves to determining the hostname: 
 ```
 $ hostname 
-gligar01.gligar.os
+gligar09.gligar.os
 
 $ echo $HOSTNAME 
-gligar01.gligar.os 
+gligar09.gligar.os
 ```
 
 And querying some basic information about the Linux kernel:
 ```
 $ uname -a 
-Linux gligar01.gligar.os 2.6.32-573.8.1.el6.ug.x86_64 #1 SMP Mon Nov 16 15:12:09
-	CET 2015 x86_64 x86_64 x86_64 GNU/Linux 
+Linux gligar10.gastly.os 5.14.0-570.42.2.el9_6.x86_64 #1 SMP PREEMPT_DYNAMIC
+    Mon Sep 8 12:15:13 EDT 2025 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 ## Exercises
